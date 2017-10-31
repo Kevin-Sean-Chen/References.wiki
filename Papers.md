@@ -1,6 +1,6 @@
 # Welcome to the References wiki!
 ## 1. Predictive coding
-    * [Predictive coding in the visual cortex: a functional interpretation of some extra-classical receptive-field effects](https://www.cs.utexas.edu/users/dana/nn.pdf)
+    [Predictive coding in the visual cortex: a functional interpretation of some extra-classical receptive-field effects](https://www.cs.utexas.edu/users/dana/nn.pdf)
 ## 2. Cortical structure and circuits
     * [General Cortical and Special Prefrontal Connections: Principles from Structure to Function](http://www.annualreviews.org/doi/full/10.1146/annurev-neuro-071714-033936?url_ver=Z39.88-2003&rfr_id=ori%3Arid%3Acrossref.org&rfr_dat=cr_pub%3Dpubmed)
 ## 3. Visual system
