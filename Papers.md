@@ -9,6 +9,8 @@
 ## 4. Modeling
 #### Network models
 [Inhibitory Plasticity Balances Excitation and Inhibition in Sensory Pathways and Memory Networks](http://science.sciencemag.org/content/334/6062/1569)
+#### Dynamical systems
+[Self-Tuned Critical Anti-Hebbian Networks](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.102.258102)
 ## 5. Machine learning
 [Why does deep and cheap learning work so well?](https://arxiv.org/abs/1608.08225)
 ## 6. Biophysics and systems bio
@@ -20,3 +22,4 @@
 ## 9. Techs
 [Whole-brain calcium imaging with cellular resolution in freely behaving Caenorhabditis elegans](http://www.pnas.org/content/113/8/E1074.full.pdf)
 ## 10. Others
+[Selectionist and evolutionary approaches to brain function: a critical appraisal](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3337445/)
