@@ -13,6 +13,7 @@
 [Self-Tuned Critical Anti-Hebbian Networks](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.102.258102)
 ## 5. Machine learning
 [Why does deep and cheap learning work so well?](https://arxiv.org/abs/1608.08225)
+[Deep Predictive Coding Networks for Video Prediction and Unsupervised Learning](https://arxiv.org/abs/1605.08104)
 ## 6. Biophysics and systems bio
 [Perspectives on theory at the interface of physics and biology](https://arxiv.org/abs/1512.08954)
 ## 7. Information theory
