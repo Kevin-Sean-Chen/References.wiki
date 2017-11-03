@@ -44,6 +44,7 @@
 
 ## 7. Information theory
 * [Information processing in living systems](https://arxiv.org/abs/1412.8752)
+* [Sparse low-order interaction network underlies a highly correlated and learnable neural population code](http://www.pnas.org/content/108/23/9679.abstract)
 * [Local information transfer as a spatiotemporal filter for complex systems](https://arxiv.org/abs/0809.3275)
 * [A universal tradeoff between power, precision and speed in physical communication](https://arxiv.org/abs/1603.07758)
 
