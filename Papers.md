@@ -100,3 +100,6 @@
 * [￼￼￼Why do we age?](https://www.nature.com/nature/journal/v408/n6809/full/408233a0.html)
 * * ageing and time perception has long been one of the final frontiers for me
 * [Bee Foraging in Uncertain Environments Using Predictive Hebbian Learning](https://papers.cnl.salk.edu/PDFs/Bee%20Foraging%20in%20Uncertain%20Environments%20Using%20Predictive%20Hebbian%20Learning%201995-3013.pdf)
+* * nothing make sense in neuroscience except in the light of animal behavior
+* [Musical rhythm spectra from Bach to Joplin obey a 1/f power law](http://www.pnas.org/content/109/10/3716)
+* * mysterious structure of musics and how they reveal mechanisms of perception are fascinating 
