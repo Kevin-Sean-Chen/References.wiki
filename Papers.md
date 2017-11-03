@@ -11,11 +11,14 @@
 ## 2. Cortical structure and circuits
 * [General Cortical and Special Prefrontal Connections: Principles from Structure to Function](http://www.annualreviews.org/doi/full/10.1146/annurev-neuro-071714-033936?url_ver=Z39.88-2003&rfr_id=ori%3Arid%3Acrossref.org&rfr_dat=cr_pub%3Dpubmed)
 * [Distributed Hierarchical Processing in the Primate Cerebral Cortex](http://www.cns.nyu.edu/~tony/vns/readings/felleman-vanessen-1991.pdf)
+* [Whose cortical column would that be?](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2904586/pdf/fnana-04-00016.pdf)
+* [A Canonical Microcircuit for Neocortex](http://www.mitpressjournals.org/doi/abs/10.1162/neco.1989.1.4.480)
 
 ## 3. Visual system
 * [Local Diversity and Fine-Scale Organization of Receptive Fields in Mouse Visual Cortex](http://www.jneurosci.org/content/31/50/18506)
 * [Highly Selective Receptive Fields in Mouse Visual Cortex](http://www.jneurosci.org/content/28/30/7520)
 * [Traveling Waves in Visual Cortex](http://www.cell.com/neuron/pdf/S0896-6273(12)00591-0.pdf)
+* [Six principles of visual cortical dynamics](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2906257/)
 
 ## 4. Models
 #### Network models
@@ -60,3 +63,5 @@
 * [Selectionist and evolutionary approaches to brain function: a critical appraisal](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3337445/)
 * [Evaluating cell reprogramming, differentiation and conversion technologies in neuroscience](https://www.nature.com/articles/nrn.2016.46)
 * [Consciousness as a State of Matter](https://arxiv.org/abs/1401.1219)
+* [￼￼￼Why do we age?](https://www.nature.com/nature/journal/v408/n6809/full/408233a0.html)
+* [Bee Foraging in Uncertain Environments Using Predictive Hebbian Learning](https://papers.cnl.salk.edu/PDFs/Bee%20Foraging%20in%20Uncertain%20Environments%20Using%20Predictive%20Hebbian%20Learning%201995-3013.pdf)
