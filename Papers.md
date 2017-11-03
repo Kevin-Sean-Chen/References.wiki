@@ -12,6 +12,7 @@
 
 ## 2. Cortical structure and circuits
 * [General Cortical and Special Prefrontal Connections: Principles from Structure to Function](http://www.annualreviews.org/doi/full/10.1146/annurev-neuro-071714-033936?url_ver=Z39.88-2003&rfr_id=ori%3Arid%3Acrossref.org&rfr_dat=cr_pub%3Dpubmed)
+* * anatomy, looking at the structure underlying computation, are extremely powerful and crucial
 * [Distributed Hierarchical Processing in the Primate Cerebral Cortex](http://www.cns.nyu.edu/~tony/vns/readings/felleman-vanessen-1991.pdf)
 * [Whose cortical column would that be?](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2904586/pdf/fnana-04-00016.pdf)
 * [A Canonical Microcircuit for Neocortex](http://www.mitpressjournals.org/doi/abs/10.1162/neco.1989.1.4.480)
@@ -97,5 +98,5 @@
 * [Consciousness as a State of Matter](https://arxiv.org/abs/1401.1219)
 * [Scalar Timing in Memory](https://www.ncbi.nlm.nih.gov/pubmed/6588812)
 * [￼￼￼Why do we age?](https://www.nature.com/nature/journal/v408/n6809/full/408233a0.html)
-* * ageing and time perception has long been one of the final frontier for me
+* * ageing and time perception has long been one of the final frontiers for me
 * [Bee Foraging in Uncertain Environments Using Predictive Hebbian Learning](https://papers.cnl.salk.edu/PDFs/Bee%20Foraging%20in%20Uncertain%20Environments%20Using%20Predictive%20Hebbian%20Learning%201995-3013.pdf)
